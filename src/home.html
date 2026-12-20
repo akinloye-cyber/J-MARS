@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+
+    <title>Home</title>    
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <header class="sticky top-0 z-50">
+        <nav class="bg-white text-black p-4">
+  <div class="container mx-auto flex justify-between items-center relative">
+    
+    <!-- 1. Logo -->
+    <!-- 2. The Checkbox Hack (Invisible toggle for mobile) -->
+    <input type="checkbox" id="menu-toggle" class="peer hidden" />
+    
+    <!-- Hamburger Icon (Visible only on mobile) -->
+    <label for="menu-toggle" class="md:hidden cursor-pointer">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </label>
+
+    <!-- 3. Desktop Menu & Mobile Dropdown -->
+    <ul class=" font-semibold text-xl hidden peer-checked:flex flex-col md:flex md:flex-row md:static absolute top-14 left-0 w-[80%] md:w-auto bg-white md:bg-transparent p-4 md:p-0 gap-4 shadow-lg md:shadow-none z-1">
+      <li><a href="#shoes" class="hover:text-blue-200 text-black">Shoes</a></li>
+      <li><a href="#wristwatches" class="hover:text-blue-200 text-black">WristWatches</a></li>
+      <li><a href="#phones" class="hover:text-blue-200 text-black">Phones</a></li>
+    </ul>
+    <div class="">
+      <p class="text-2xl font-bold font-serif"> J-MARS</p>
+    </div>
+    <div class=" gap-4 md:gap-6 items-center hidden md:flex">
+      <a href="#" class="hover:text-amber-400 text-black font-semibold flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart preview-icon"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/><circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/></svg>
+        Cart</a>
+
+      <a href="#" class="hover:text-amber-400 text-black font-semibold flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-question-mark preview-icon"><circle cx="12" cy="12" r="10"/><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/><path d="M12 17h.01"/></svg>
+        Help
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6"/></svg>
+      </a>
+
+      <a href="#" class="hover:text-amber-400 text-black font-semibold flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round preview-icon"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+        Account
+      </a>
+    </div>
+  </div>
+</nav>
+  </header>
+
+  <body class="">
+    <div class="p-4">
+    <input class="rounded-2xl px-5 w-full md:w-1/2 m-1 bg-gray-100 h-10" type="search" placeholder="Search for Phones, Wristwatches, shoes, and many more">
+    </div>
+    <section class="bg-amber-500" id="top">
+      <p class="pt-5 pl-5 font-bold font-serif">Recommended for you</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 rounded-2xl text-black gap-8 md:gap-10 px-5 py-4 md:pl-40">
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/image3.jpeg" alt="" class="w-fit h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Pinnacle Blender</p>
+        <h6 class=" text-gray-300 text-sm">4.2 rating</h6>
+        <p class="font-semibold">#12, 587</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (21).jpeg" alt="" class="w-fit h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">iPhone 17 pro max</p>
+        <h6 class=" text-gray-300 text-sm">4.7 rating</h6>
+        <p class="font-semibold">#2, 800, 000. 59</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 w-fit">
+          <div class="">
+            <img src="./assets/images (4).jpeg" alt="" class="w-fit h-fit md:h-60 rounded-2xl md:w-55">
+            <p class="font-semibold text-lg">Gucci Unisex half Shoe</p>
+        <h6 class=" text-gray-300 text-sm">4.2 rating</h6>
+        <p class="font-semibold">#9, 000. 78</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class=" book justify-center p-4" id="shoes">
+      <h1 class="pt-5 pl-5 font-bold font-serif">Shoes</h1>
+      <div class="grid grid-cols-2 md:grid-cols-5 rounded-2xl text-black gap-6 md:gap-8 md: pt-2">
+
+      <div class="card p-2 border-border border w-fit rounded-2xl">
+        <div class="">
+        <img src="./assets/images (10).jpeg" alt="" class="w-fit h-fit md:h-50 rounded-2xl">
+        <p class="font-semibold text-lg">Female/unisex Gucci Leather Palm</p>
+        <h6 class=" text-gray-400 text-sm">3.9 rating</h6>
+        <p class="font-semibold">#6, 599. 99</p>
+        <a href="order.html">
+          <button class="bg-amber-200 m-0 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+      </div>
+      </div>
+
+      <div class="card p-2 rounded-2xl w-fit border-border border">
+        <div class="">
+          <img src="./assets/images (12).jpeg" alt="" class="w-full h-fit md:h-50 rounded-2xl">
+          <p class="font-semibold text-lg">Female Louis Vuitton Footwear</p>
+          <h6 class=" text-gray-400 text-sm">4.0 rating</h6>
+          <p class="font-semibold">#12, 000. 00</p>
+          <a href="order.html">
+            <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+              Add to Cart
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <div class="card rounded-2xl w-fit border-border border p-2">
+        <div class="">
+        <img src="./assets/images (5).jpeg" alt="" class="w-full h-fit md:h-50 rounded-2xl">
+        <p class="font-semibold text-lg">Black Gucci loafers(size: 42)</p>
+        <h6 class=" text-gray-400 text-sm">4.2 rating</h6>
+        <p class="font-semibold">#25, 000. 00</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div> 
+      </div>
+
+      <div class="card  border-border border p-2 rounded-2xl w-fit">
+        <div class="">
+        <img src="./assets/images (11).jpeg" alt="" class="w-full h-fit md:h-50 rounded-2xl">
+        <p class="font-semibold text-lg">5.1 inch female heel(size: 40)</p>
+        <h6 class=" text-gray-400 text-sm">4.1 rating</h6>
+        <p class="font-semibold">#10, 000. 59</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div>
+      </div>
+
+      <div class="card rounded-2xl p-2 border-border border">
+        <div class="">
+        <img src="./assets/images (6).jpeg" alt="" class="w-full h-fit md:h-50 rounded 2xl">
+        <p class="font-semibold text-lg"> Casual Men's Louis Vuitton Sneakers</p>
+        <h6 class=" text-gray-400 text-sm">4.5 rating</h6>
+        <p class="font-semibold">#35, 000. 00</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div>
+      </div>
+
+      <div class="card rounded-2xl border-border border p-2">
+        <div class="">
+        <img src="./assets/images (8).jpeg" alt="" class="rounded-2xl h-fit w-full md:h-50">
+        <p class="font-semibold text-lg">Louis Vuitton ladies casual footwear</p>
+        <h6 class=" text-gray-400 text-sm">4.0 rating</h6>
+        <p class="font-semibold">#9, 875. 98</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div>
+      </div>
+
+      <div class="card rounded-2xl border-border border p-2">
+        <div class="">
+        <img src="./assets/images (31).jpeg" alt="" class="rounded-2xl h-fit w-full md:h-50">
+        <p class="font-semibold text-lg">Casual ladies comfy rubber footwear</p>
+        <h6 class=" text-gray-400 text-sm">4.0 rating</h6>
+        <p class="font-semibold">#5, 761. 18</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div>
+      </div>
+
+      <div class="card rounded-2xl border-border border p-2">
+        <div class="">
+        <img src="./assets/images (7).jpeg" alt="" class="rounded-2xl h-fit w-full md:h-50">
+        <p class="font-semibold text-lg">Louis Vuitton Men's Business Shoe</p>
+        <h6 class=" text-gray-400 text-sm">4.0 rating</h6>
+        <p class="font-semibold">#19, 834. 80</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div>
+      </div>
+
+      <div class="card rounded-2xl border-border border p-2">
+        <div class="">
+        <img src="./assets/images (32).jpeg" alt="" class="rounded-2xl h-fit w-full md:h-50">
+        <p class="font-semibold text-lg">Ladies casual breathable mesh flat</p>
+        <h6 class=" text-gray-400 text-sm">4.6 rating</h6>
+        <p class="font-semibold">#9, 875. 98</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div>
+      </div>
+
+      <div class="card rounded-2xl border-border border p-2">
+        <div class="">
+        <img src="./assets/images 35.jpeg" alt="" class="rounded-2xl h-fit w-full md:h-50">
+        <p class="font-semibold text-lg">Balenciaga black business leather shoe for men</p>
+        <h6 class=" text-gray-400 text-sm">4.0 rating</h6>
+        <p class="font-semibold">#9, 875. 98</p>
+        <a href="order.html">
+
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+        </div>
+      </div>
+
+      </div>
+    </section>
+        <section class="bg-amber-500" id="wristwatches">
+          <h1 class="pt-5 pl-5 font-bold font-serif">WristWatches</h1>
+      <div class="grid grid-cols-2 md:grid-cols-3 rounded-2xl text-black gap-6 md:gap-8 md: pt-2 m-4 md:pb-4">
+
+            <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/richard-mille-rm-007-automatic-45290.jpg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Richard Millie</p>
+        <h6 class=" text-gray-300 text-sm">4.6 rating</h6>
+        <p class="font-semibold">#1, 504, 540.51</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+        
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/1760743862-bugatti-tourbillon-1-2-copy.jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Tourbillion</p>
+        <h6 class=" text-gray-300 text-sm">4.4 rating</h6>
+        <p class="font-semibold">#873, 271. 55</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/3ad5508d-45bd-4bf1-a237-b3a23418540a.jpg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Rolex Perpetual Datejust</p>
+        <h6 class=" text-gray-300 text-sm">4.3 rating</h6>
+        <p class="font-semibold">#924, 500. 00</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/omega-blp-2w-speedmaster-aug26.jpg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Omega speedmaster</p>
+        <h6 class=" text-gray-300 text-sm">4.2 rating</h6>
+        <p class="font-semibold">#894, 766. 09</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (2).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Santos de Cartier</p>
+        <h6 class=" text-gray-300 text-sm">4.8 rating</h6>
+        <p class="font-semibold">#1, 258, 762. 77</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (1).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Quartz Poedagar</p>
+        <h6 class=" text-gray-300 text-sm">4.2 rating</h6>
+        <p class="font-semibold">#761, 654. 81</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (3).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Seiko Automatic GMT</p>
+        <h6 class=" text-gray-300 text-sm">4.7 rating</h6>
+        <p class="font-semibold">#669, 897. 07</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/4ebce256793486b945535d9c755a86a2_PP_5270P_014_9.jpg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Patek Phillipe Geneve</p>
+        <h6 class=" text-gray-300 text-sm">4.2 rating</h6>
+        <p class="font-semibold">#567, 435. 95</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images.jpeg" alt="" class="w-fit h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Hublot Master</p>
+        <h6 class=" text-gray-300 text-sm">4.5 rating</h6>
+        <p class="font-semibold">#439, 871. 671</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+        </div>
+        </section>
+        <section id="phones">
+          <h1 class="pt-5 pl-5 font-bold font-serif">Phones</h1>
+      <div class="grid grid-cols-1 md:grid-cols-5 rounded-2xl text-black justify-between gap-6 md: pt-2 m-4 md:pb-4">
+
+            <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (22).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Red Magic 10pro + 12gb RAM + 512gb ROM</p>
+        <h6 class=" text-gray-400 text-sm">4.6 rating</h6>
+        <p class="font-semibold">#1, 196, 613.64</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (20).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">iPhone 17 + 1TB + iOS26 + Face ID</p>
+        <h6 class=" text-gray-400 text-sm">4.6 rating</h6>
+        <p class="font-semibold">#2, 225, 100.36</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (19).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">iPhone 17 air + 1TB + iOS26 + Face ID</p>
+        <h6 class=" text-gray-400 text-sm">4.3 rating</h6>
+        <p class="font-semibold">#3, 169, 400.81</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (13).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Samsung S24 Ultra + 512GB + 12gb RAM</p>
+        <h6 class=" text-gray-400 text-sm">4.5 rating</h6>
+        <p class="font-semibold">#,1 800, 625.32</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+
+        <div class="card1 border border-border rounded-2xl p-2 md:w-fit">
+          <div class="">
+            <img src="./assets/images (18).jpeg" alt="" class="w-full h-fit md:h-60 rounded-2xl">
+            <p class="font-semibold text-lg">Fairly used iPhone X + 128GB + iOS16 + Face ID</p>
+        <h6 class=" text-gray-400 text-sm">3.2 rating</h6>
+        <p class="font-semibold">#250, 000. 87</p>
+            <a href="order.html">
+          <button class="bg-amber-200 p-2 w-fit text-black cursor-pointer rounded-lg ">
+            Add to Cart
+          </button>
+        </a>
+          </div>
+        </div>
+  </div>
+        </section>
+        <footer class="bg-gray-700">
+          <div class="flex justify-center py-4 text-center">
+          <a class=" mx-auto hover:text-amber-400 text-black font-semibold bg-gray-700 w-full" href="#top">
+          BACK TO TOP
+          </a>
+          </div>
+          <div class="flex flex-col md:flex-row justify-between md:px-60 py-8 gap-16 m-5">
+            <div class="flex-col md:px-10 text-xs">
+          <p class="font-black text-indigo-400 text-xs">Product</p>
+          <p class="py-1  text-gray-400">Shoes</p>
+          <p class="py-1  text-gray-400">Phones</p>
+          <p class="py-1  text-gray-400">Wristwatches</p>
+          <p class="py-1  text-gray-400">Jewellries</p>
+          </div>
+
+          <div class="flex-col md:px-10 text-xs">
+            <p class="font-black text-indigo-400">Company</p>
+            <p class="py-1 text-gray-400">About Us</p>
+            <p class="py-1 text-gray-400">Careers</p>
+            <p class="py-1 text-gray-400">Blog</p>
+            <p class="py-1 text-gray-400">Press</p>
+          </div>
+          <div class="flex-col md:px-10 text-xs">
+            <p class="font-black text-indigo-400">Support</p>
+            <p class="py-1 text-gray-400">Help center</p>
+            <p class="py-1 text-gray-400">Safety</p>
+            <p class="py-1 text-gray-400">FAQ</p>
+            <p class="py-1 text-gray-400">Contact support</p>
+          </div>
+          <div class="flex-col md:px-10 text-xs">
+            <p class="font-black text-indigo-400">Legal</p>
+            <p class="py-1 text-gray-400">Privacy policy</p>
+            <p class="py-1 text-gray-400">Terms of service</p>
+            <p class="py-1 text-gray-400">Cokie policy</p>
+          </div>
+      </div>
+      <hr
+          class=" border-linear-to-r from-blue-500 to-purple-500 mt-9 md:mx-30 mx-6"/>
+          <div class="flex justify-between text-xs">
+              <div class="flex gap-4 md:px-30 py-8 px-6">
+                  <p>Privacy</p>
+                  <p>Terms</p>
+                  <p>Service</p>
+                <p>© 2026 J-MARS. All rights reserved.</p>
+          
+              </div>
+          </div>       
+        </footer>
+      </body>
+</html>
